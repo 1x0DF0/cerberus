@@ -1,0 +1,3 @@
+/run/media/bit/Untitled1/cerberus/cmake-build-mingw/CMakeFiles/cerberus.dir
+/run/media/bit/Untitled1/cerberus/cmake-build-mingw/CMakeFiles/edit_cache.dir
+/run/media/bit/Untitled1/cerberus/cmake-build-mingw/CMakeFiles/rebuild_cache.dir
